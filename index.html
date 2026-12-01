@@ -179,12 +179,46 @@
     }
 
     /* Bingkai melengkung (Arch) untuk bahagian UTAMA */
-    #sec-main {
-      background: var(--arch-bg);
+     #sec-main {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.90) 0%,
+      rgba(243, 249, 255, 0.94) 100%
+    ),
+      url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80')
+      center / cover no-repeat;
       border-radius: 220px 220px 24px 24px;
       padding: 3.5rem 1.5rem 2.5rem;
       border: 1px solid var(--border);
     }
+    #sec-main > * {
+  position: relative;
+  z-index: 1;
+}
+
+.monogram-initials {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.3rem;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: var(--primary);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.25rem 1.15rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+}
+
+.monogram-initials span {
+  font-style: italic;
+  font-size: 1.65rem;
+  color: var(--accent);
+}
 
     .bismillah-arabic {
       font-family: 'Amiri', serif;
@@ -558,32 +592,37 @@
     <main id="main-content">
 
       <!-- BAHAGIAN 1: UTAMA -->
-      <section id="sec-main">
-        <p class="bismillah-arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
-        <p class="section-kicker">Dengan Penuh Kesyukuran</p>
+      <!-- BAHAGIAN 1: UTAMA -->
+<section id="sec-main">
+  <p class="bismillah-arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+  <p class="section-kicker">Dengan Penuh Kesyukuran</p>
 
-        <h1 class="hero-quote">Dua hati,<br>satu perjalanan.</h1>
+  <div class="monogram-initials" aria-label="Faris dan Balqis">
+    F <span>&amp;</span> B
+  </div>
 
-        <div class="parents-block">
-          <div>Ibhrahim</div>
-          <div class="parents-amp">&amp;</div>
-          <div>Sabariah</div>
-        </div>
+  <h1 class="hero-quote">Dua hati,<br>satu perjalanan.</h1>
 
-        <div class="diamond-divider">
-          <span class="diamond-shape"></span>
-        </div>
+  <div class="parents-block">
+    <div>Ibhrahim</div>
+    <div class="parents-amp">&amp;</div>
+    <div>Sabariah</div>
+  </div>
 
-        <p class="invitation-text">
-          Dengan penuh kesyukuran, kami mempersilakan Dato’, Datin, Tuan, Puan serta seisi keluarga hadir ke majlis perkahwinan anakanda kami.
-        </p>
+  <div class="diamond-divider">
+    <span class="diamond-shape"></span>
+  </div>
 
-        <div class="couple-highlight">
-          Umairah Balqis Binti Ibhrahim
-          <span class="amp">&amp;</span>
-          Muhammad Faris Rushdi Bin Muhammad Farhan
-        </div>
-      </section>
+  <p class="invitation-text">
+    Dengan penuh kesyukuran, kami mempersilakan Dato’, Datin, Tuan, Puan serta seisi keluarga hadir ke majlis perkahwinan anakanda kami.
+  </p>
+
+  <div class="couple-highlight">
+    Umairah Balqis Binti Ibhrahim
+    <span class="amp">&amp;</span>
+    Muhammad Faris Rushdi Bin Muhammad Farhan
+  </div>
+</section>
 
       <!-- BAHAGIAN 2: TARIKH -->
       <section id="sec-date">
